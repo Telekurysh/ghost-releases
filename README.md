@@ -1,2 +1,18 @@
-# ghost-releases
-Ghost for macOS — downloadable installers and release notes.
+# Ghost для macOS
+
+**[Скачать Ghost.dmg (последняя версия)](https://github.com/Telekurysh/ghost-releases/releases/latest/download/Ghost.dmg)**
+
+[Все версии](https://github.com/Telekurysh/ghost-releases/releases)
+
+Ghost — приложение для работы с Codex: быстрый и подробный ответы, Markdown, таблицы и базовые формулы LaTeX.
+
+## Установка
+
+1. Требуется macOS 14 или новее; поддерживаются Intel и Apple Silicon.
+2. Скачайте `Ghost.dmg`, откройте образ и перетащите Ghost в «Программы».
+3. Установите [официальный Codex CLI](https://developers.openai.com/codex/cli/) и войдите в собственный аккаунт ChatGPT командой `codex login`.
+4. Запустите Ghost и выберите модели. Каждый запрос к двум моделям расходует лимиты вашего аккаунта.
+
+Сборка локально подписана (ad hoc), но не нотариально заверена Apple. macOS может ограничивать её запуск. Используйте функции записи речи и снимков экрана только с согласия участников и согласно правилам встречи.
+
+Здесь публикуются только установщики и инструкции; исходный код не размещается в этом репозитории.
